@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /analyze/*
+Allow: /tools/*
+Disallow: /api/
+
+Sitemap: https://tools.sendmarc.com/sitemap.xml
